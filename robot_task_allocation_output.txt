@@ -1,0 +1,29 @@
+ROBOT TASK ALLOCATION OUTPUT
+
+Robots:
+r1 - Capacity: 7
+r2 - Capacity: 6
+r3 - Capacity: 8
+r4 - Capacity: 5
+
+Tasks:
+t1 - Requirement: 5
+t2 - Requirement: 4
+t3 - Requirement: 6
+t4 - Requirement: 3
+t5 - Requirement: 2
+
+Cost Matrix:
+[9, 2, 7, 8, 6]
+[6, 4, 3, 7, 5]
+[5, 8, 1, 8, 3]
+[7, 6, 9, 4, 2]
+
+Final Allocation:
+r1 -> t2 (Cost: 2)
+r2 -> t3 (Cost: 3)
+r3 -> t5 (Cost: 3)
+r4 -> t4 (Cost: 4)
+
+Total Cost: 12
+Time Complexity: O(n^2)
